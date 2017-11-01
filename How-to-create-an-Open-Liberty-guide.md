@@ -52,3 +52,8 @@ Use Asciidoctor to build the HTML locally; this is what the website will use and
 3. Review by SME for technical accuracy and feedback
 4. Review and editing for language
 5. Review and walkthrough by a non-SME (e.g. new user, less experienced person) to ensure the guide works, and that the structure makes sense and is usable.
+
+### Creating a guide
+
+* Create a repository - TBC - for now, just create a public repo on your account
+* [Test your guide](/OpenLiberty/guides-common/wiki/Testing-your-guide)
