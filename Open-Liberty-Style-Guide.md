@@ -7,7 +7,7 @@ Open Liberty Style
   * Do not use "i.e." and other Latin abbreviations.
     * Example: "Open a text editor (i.e. Microsoft Word)."
     * Use something like "such as" instead.
-    * Example: "Open a text editor such as Microsoft Word.")
+    * Example: "Open a text editor such as Microsoft Word."
 * Acronyms
   * Use your discretion when spelling out acronyms. How likely will the user be able to recognize the acronym?
   * You do not need to spell out the following common acronyms because users probably already know them:
