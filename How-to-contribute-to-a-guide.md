@@ -24,7 +24,12 @@ An [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub 
   3. At the top of the page, click the **Fork** button. This creates a copy of the repository in your account. ([Find out more about forks](https://help.github.com/articles/fork-a-repo/).)
   4. Clone the forked repository to your machine. In the terminal: `git clone https://github.com/lauracowen/guide-rest-intro.git` (replace this URL with the URL you get when you click the green **Clone or download** button on the repository's webpage).
     You should now have a directory called `guide-rest-intro` in your current location (`/Users/laura/github/openliberty/openliberty.io/src/main/content`).
-2. In the terminal: `cd guide-rest-intro`.
+2. In the terminal: `cd guide-rest-intro`. This is the guide. The `README.adoc` file contains the guide text.
+3. Wait a few seconds then, in your browser, visit `http://0.0.0.0:4000/guides` and the guide should now appear on the page. Click the guide to go its webpage.
+4. Make a change to the text in `README.adoc` file (see the [Asciidoctor syntax quick reference](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/) and [Asciidoctor writer's guide](http://asciidoctor.org/docs/asciidoc-writers-guide/)).
+5. Wait a moment then refresh the web browser. Your change should automatically have been rebuilt.
+
+
 
 
 
