@@ -13,6 +13,8 @@ An [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub 
     In your web browser, can see the Open Liberty website running on your local machine in Docker. If you navigate to the Guides section of the site, there are no guides. That's because the guides live in separate git repositories and you haven't cloned them yet.
 7. In the terminal, move to the content part of your local copy of the Open Liberty website: `cd openliberty.io/src/main/content`
 8. Create a directory called `guides`: `mkdir guides`
+9. Move to the directory: `cd guides`
+10. Clone the `openliberty/guides-common` repository. This contains common files that all the guides use; you probably won't be editing it so you can just clone the original for your test environment: `git clone https://github.com/OpenLiberty/guides-common.git`
 
 ## Editing guides (repeat for each guide)
 
@@ -20,16 +22,9 @@ An [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub 
   1. Log into your GitHub.com account.
   2. Find the repository for the guide (I'm using the REST guide as an example here).
   3. At the top of the page, click the **Fork** button. This creates a copy of the repository in your account. ([Find out more about forks](https://help.github.com/articles/fork-a-repo/).)
-  4. Clone the forked repository to your machine; e.g. `git clone https://github.com/lauracowen/guide-rest-intro.git`. You should now have a directory at `/Users/laura/github/openliberty/openliberty.io/src/main/content`
-2. 
-
-
-For example: `git clone https://github.com/OpenLiberty/guide-rest-intro.git`
-2. 
-
-5. 
-
-6. Clone the repository of the guide you want to edit; for example: `git clone https://github.com/OpenLiberty/guide-rest-intro.git`
+  4. Clone the forked repository to your machine. In the terminal: `git clone https://github.com/lauracowen/guide-rest-intro.git` (replace this URL with the URL you get when you click the green **Clone or download** button on the repository's webpage).
+    You should now have a directory called `guide-rest-intro` in your current location (`/Users/laura/github/openliberty/openliberty.io/src/main/content`).
+2. In the terminal: `cd guide-rest-intro`.
 
 
 
