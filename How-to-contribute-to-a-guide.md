@@ -12,7 +12,7 @@ An [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub 
 6. In a web browser, visit: `http://0.0.0.0:4000` (it might take up to 40 seconds to start properly so give it a minute)
     In your web browser, can see the Open Liberty website running on your local machine in Docker. If you navigate to the Guides section of the site, there are no guides. That's because the guides live in separate git repositories and you haven't cloned them yet.
 7. In the terminal, move to the content part of your local copy of the Open Liberty website: `cd openliberty.io/src/main/content`
-8. Create a directory called `guides`: `mkdir guides`
+8. Create a directory called `guides`. In the terminal: `mkdir guides`
 9. Move to the directory: `cd guides`
 10. Clone the `openliberty/guides-common` repository. This contains common files that all the guides use; you probably won't be editing it so you can just clone the original for your test environment: `git clone https://github.com/OpenLiberty/guides-common.git`
 
