@@ -13,8 +13,3 @@ An [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub 
 
 
 
-
-
-## Testing changes
-
-It goes without saying really that if you make a change to the sample code in a guide, you must test it. The same principle applies to making changes to the guide text. The code and the text are tightly integrated so changes to the code might require changes in the text, even if you didn't intend to update the text.
