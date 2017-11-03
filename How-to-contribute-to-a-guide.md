@@ -16,6 +16,16 @@ An [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub 
 9. Move to the directory: `cd guides`
 10. Clone the `openliberty/guides-common` repository. This contains common files that all the guides use; you probably won't be editing it so you can just clone the original for your test environment: `git clone https://github.com/OpenLiberty/guides-common.git`
 
+### To speed up the rebuild (optional)
+(I've not tried this yet)
+It takes almost 40 seconds to build the Jekyll site. The reason for that is because there are a number of optimizations that take place (minification of CSS/JS/HTML). Within the dev environment, those optimizations aren't really necessary, so you can safely turn them off by switching the following values in the `_config.yml` file that is in that same directory as the `guides` directory:
+
+* `assets: compress: css: false`
+* `assets: compress: js: false`
+* `minify_html: false`
+
+(Just make sure not to deliver these changes to GitHub.) You might need to stop and restart the Docker container to pick up the changes: `docker restart jekyll_site`
+
 ## Editing guides (repeat for each guide)
 
 1. On the GitHub.com website, fork the repository of the guide you want to edit:
