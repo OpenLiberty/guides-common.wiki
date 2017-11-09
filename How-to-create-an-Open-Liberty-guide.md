@@ -3,16 +3,16 @@ This is a working draft that we're compiling to produce some nice, simple guidan
 * The scope of an Open Liberty guide.
   * What to include and what to leave out.
   * What to focus on.
-* Structure a guide.
+* Structure of a guide.
 * Sample code in the repository that accompanies the guide.
 
-It should also provide links to extra info in case the contributor needs it, eg:
+It should also provide links to extra info in case the contributor needs it, e.g.:
 
 * Using AsciiDoc to write the guide.
 * Running a local build of your guide to see how it looks.
 * Creating a repo with folder/file structure and example repo to follow.
 
-### Exemplar Guide
+### Exemplar guide
 Published guides on openliberty.io are examples that can be referenced. Specifically, start with the [REST guide](https://openliberty.io/guides/rest-intro.html).
 
 ### Know your audience!
@@ -34,9 +34,9 @@ Overall, the guide should help the user learn about the technology that is the f
 
 (TODO: Provide a template Asciidoc file?)
 
-### How Guides will be written
+### How guides will be written
 
-Each Guide is hosted in a separate GitHub repository. One of the first instructions in the guide is to do a `git clone`, so it is important that this is fast and focused on the guide being used. The repository is called `guide-<short name for guide>`. For example, `guide-rest-intro`. The repository contains a `start` folder, a `finish` folder, and a `README.adoc`. The `start` folder is the starting point for running through the guide. That folder, plus the instructions, should result in the code in the `finish` folder. 
+Each guide is hosted in a separate GitHub repository. One of the first instructions in the guide is to do a `git clone`, so it is important that this is fast and focused on the guide being used. The repository is called `guide-<short name for guide>`. For example, `guide-rest-intro`. The repository contains a `start` folder, a `finish` folder, and a `README.adoc`. The `start` folder is the starting point for running through the guide. That folder, plus the instructions, should result in the code in the `finish` folder. 
 
 The guide is written in [AsciiDoc](http://asciidoctor.org/docs/asciidoc-writers-guide/). When providing code snippets in the guide, import the relevant bits of source code in the `finish` folder (i.e. the completed sample). That means that any changes to the application source will be reflected in the build webpage, no need to copy and paste. [AsciiDoc `includes`](http://asciidoctor.org/docs/user-manual/#include-directive) are very powerful and can select based on tags or line numbers. In general tags are a better approach since they are more resilient to code change.
 
