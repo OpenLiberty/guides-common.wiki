@@ -32,7 +32,7 @@ The aim is to get the user doing something as quickly as possible. We do this in
 
 Overall, the guide should help the user learn about the technology that is the focus of the guide. Make sure to explain *why* the code is written in a particular way (as long as it's relevant to the technology).
 
-(TODO: Provide a template Asciidoc file?)
+A template adoc for the guides is [here](https://github.com/OpenLiberty/guides-common/blob/master/template.adoc) - View the template in an editor or as raw text and see the comments for instructions and details.
 
 ### How guides will be written
 
