@@ -30,10 +30,10 @@ Open Liberty Style
     * Java(TM) <= trademark
     * IBM(R) <= Registered trademark
 * Menu cascade and UI controls
-  * Use *strong text* (enclosed with asterisks) to indicate a ui control.
+  * Use *strong text* (enclosed with asterisks) to indicate a UI control.
     * Example: Select the *Enter* button to submit the form.
   * Use *strong text* to indicate each ui control in a menu cascade.
-    * Use a right-facing bracket in between each ui control.
+    * Use a right-facing bracket in between each UI control.
     * Example: Graphics > Photoshop > Liberty_Images
     * Note: You need to add spaces between the bracket (>) characters and the words that come before and after them. If you do not add the spaces, the strong text will not appear for each ui control.
 * Format variable names with italics.
