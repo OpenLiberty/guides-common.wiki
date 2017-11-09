@@ -6,11 +6,11 @@ An [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub 
 
 1. Install [Docker](https://www.docker.com/community-edition#/download).
 2. Download a Docker image containing all the software you need to run a local test site of OpenLiberty.io. In a terminal: `docker pull lauracowen/jekyll`
-3. Create a directory to work in. For example, I'm working `/Users/laura/github/openliberty/` so substitute your directory path when you see that in the examples below.
+3. Create a directory to work in. For example, I'm working in `/Users/laura/github/openliberty/` so substitute your directory path when you see that in the examples below.
 4. In a terminal, move to the directory you just created: `git clone https://github.com/OpenLiberty/openliberty.io`
 5. In the terminal: `docker run --name jekyll_site -it -d -p 4000:4000 -v /Users/laura/github/openliberty/openliberty.io/src/main/content:/home/jekyll lauracowen/jekyll`
 6. In a web browser, visit: `http://localhost:4000` (it might take up to 40 seconds to start properly so give it a minute)
-    In your web browser, can see the Open Liberty website running on your local machine in Docker. If you navigate to the Guides section of the site, there are no guides. That's because the guides live in separate git repositories and you haven't cloned them yet.
+    Check that you can see the Open Liberty website, which is running on your local machine in Docker, in your browser. If you navigate to the Guides section of the site, there are no guides. That's because the guides live in separate git repositories and you haven't cloned them yet.
 7. In the terminal, move to the content part of your local copy of the Open Liberty website: `cd openliberty.io/src/main/content`
 8. Create a directory called `guides`. In the terminal: `mkdir guides`
 9. Move to the directory: `cd guides`
@@ -56,6 +56,7 @@ When you're happy with how your changes look in the test site, you can create a 
   3. Check that the correct file and changes are included in the pull request, then enter a description of the changes you've made in the pull request.
   4. Add a reviewer to the pull request.
   5. Submit the pull request.
+  6. Optionally, link your pull request to the issue(s) that it resolves. Feel free to create new issues as appropriate.
 
 The reviewer will then be notified to review the changes. They might ask you to make some modifications. If they do, just make your changes locally and go through the `git add`, `git commit`, `git push` steps again (use the same branch). I think the PR is automatically updated to include the changes...[check this]. When the reviewer is happy, they'll merge your changes into the `master` branch of the guide. Next time the guide is built, the changes will be incorporated into the live website at `http://openliberty.io/guides`. And you're done!
 
