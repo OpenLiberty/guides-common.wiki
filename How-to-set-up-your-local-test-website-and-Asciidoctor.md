@@ -7,14 +7,17 @@ Check the guide transforms to HTML correctly *and* the content looks right on th
 
 You can install the test software on your computer directly or you can install Docker and use the preinstalled Docker image so that you don't have to install all the pre-requisite software.
 
+## Local test website
 
-## Setting up a local test website on your computer
+Testing in a local test website means that your guide gets transformed to HTML from .adoc *and* is presented with the full OpenLiberty.io website stylesheet so that you can see it as it will be published. New guides should definitely be tested like this before publishing. Ideally all guides should be checked like this before publishing changes. But running the local test website for all editing changes might be a bit slow (as the whole website gets rebuilt every time you make a change). While you're just editing a guide, you might prefer to take the Asciidoctor-only approach (see further down the page).
+
+### Setting up a local test website on your computer
 
 If you want to take this approach, you can [install Jekyll](https://jekyllrb.com/docs/quickstart/) on your computer. This requires a whole set of prerequisite software (inc. Ruby, Bundler, make, and so on). Also, Jekyll isn't really supported on Windows.
 
 So I created a Docker image to do all this for you...
 
-## Setting up a local test website using Docker
+### Setting up a local test website using Docker
 
 [Note that we are still testing this, especially on Windows which seems to require that you restart the Docker container each time you want to see a change you've made.]
 
@@ -51,13 +54,17 @@ It takes almost 40 seconds to build the Jekyll site. The reason for that is beca
 
 (Just make sure not to deliver these changes to GitHub.) You might need to stop and restart the Docker container to pick up the changes: `docker restart jekyll_site`
 
-## Setting up Asciidoctor on your computer
+## Asciidoctor only
+
+If you prefer not to test in the full website, you can just test with Asciidoctor. The benefit of just testing with Asciidoctor is that it is much quicker to re-run the adoc-to-HTML transformation and refresh your browser for each edit you make to the .adoc file. The downside is that Asciidoctor just uses the default stylesheet so you can't see the guide as it will look when published on the OpenLiberty.io website.
+
+### Setting up Asciidoctor on your computer
 
 Here's [how to install Asciidoctor on your computer](http://asciidoctor.org/docs/install-toolchain/). Again, it has prerequisite software (inc. Ruby, Bundler, and so on).
 
 The nice people at Asciidoctor created a Docker image to use instead...
 
-## Setting up Asciidoctor using Docker
+### Setting up Asciidoctor using Docker
 
 1. Install [Docker](https://www.docker.com/community-edition#/download).
 2. Download a Docker image containing all the software you need to run Asciidoctor against your guide text files (README.adoc). In a terminal: `docker pull asciidoctor/docker-asciidoctor`
