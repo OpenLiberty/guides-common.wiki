@@ -7,6 +7,10 @@
   4. Clone the forked repository to your machine. In the terminal: `git clone https://github.com/lauracowen/guide-rest-intro.git` (replace this URL with the URL you get when you click the green **Clone or download** button on the repository's webpage).
     You should now have a directory called `guide-rest-intro` in your current location (`/Users/laura/github/openliberty/openliberty.io/src/main/content/guides`).
 2. In the terminal: `cd guide-rest-intro`. This is the guide. The `README.adoc` file contains the guide text.
+3. Edit the README.adoc file using [Asciidoc](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/).
+4. Test your changes:
+  1. At minimum, run Asciidoctor against the README.adoc file to generate the HTML version. Doing this checks that the file transforms to HTML and none of the tagging is broken. But the formatting and style won't look exactly like the end result.
+  2. Ideally, check the guide in [a local test website](https://github.com/OpenLiberty/guides-common/wiki/How-to-set-up-your-local-test-website). Doing this shows you the formatting and style of the end result.
 
 
 ### Publish your changes
