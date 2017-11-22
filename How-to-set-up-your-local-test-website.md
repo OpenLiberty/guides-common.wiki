@@ -1,8 +1,24 @@
-How to clone, edit, test, and publish changes to guides.
+When you make a change to a guide on the Open Liberty website, test that the guide displays correctly before you publish the change.
 
-An [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub repository (e.g. the [Creating a RESTful web service guide](https://openliberty.io/guides/rest-intro.html) lives in the [openliberty/guide-rest-intro](https://github.com/OpenLiberty/guide-rest-intro) repository). In the repository is the text of the guide (in the README.adoc) and the sample code (in the `start` and `finish` directories).
+What? | How?
+------------ | -------------
+Check the guide transforms to HTML correctly without any errors. | [Install and run Asciidoctor on your computer]() OR [Run Asciidoctor using Docker]()
+Check the guide transforms to HTML correctly *and* the content looks right on the Open Liberty website. | [Install and run a local test website]() OR [Install and run a local test website using Docker]()
 
-## Set up your test environment (one-time set up)
+You can install the test software on your computer directly or you can install Docker and use the preinstalled Docker image so that you don't have to install all the pre-requisite software.
+
+
+## Setting up a local test website on your computer
+
+If you want to take this approach, you can [install Jekyll](https://jekyllrb.com/docs/quickstart/) on your computer. This requires a whole set of prerequisite software (inc. Ruby, Bundler, make, and so on). Also, Jekyll isn't really supported on Windows.
+
+So I created a Docker image to do all this for you...
+
+## Setting up a local test website using Docker
+
+[Note that we are still testing this, especially on Windows which seems to require that you restart the Docker container each time you want to see a change you've made.]
+
+Using [Docker](https://docs.docker.com/get-started/) means that you don't need to install all the pre-requisite software (like Jekyll, Ruby, and relevant Jekyll gems) because the Docker image already has it all installed for you.
 
 1. Install [Docker](https://www.docker.com/community-edition#/download).
 2. Download a Docker image containing all the software you need to run a local test site of OpenLiberty.io. In a terminal: `docker pull lauracowen/jekyll`
@@ -35,3 +51,28 @@ It takes almost 40 seconds to build the Jekyll site. The reason for that is beca
 
 (Just make sure not to deliver these changes to GitHub.) You might need to stop and restart the Docker container to pick up the changes: `docker restart jekyll_site`
 
+## Setting up Asciidoctor on your computer
+
+Here's [how to install Asciidoctor on your computer](http://asciidoctor.org/docs/install-toolchain/). Again, it has prerequisite software (inc. Ruby, Bundler, and so on).
+
+The nice people at Asciidoctor created a Docker image to use instead...
+
+## Setting up Asciidoctor using Docker
+
+1. Install [Docker](https://www.docker.com/community-edition#/download).
+2. Download a Docker image containing all the software you need to run Asciidoctor against your guide text files (README.adoc). In a terminal: `docker pull asciidoctor/docker-asciidoctor`
+3. In a terminal, start the Docker container (where `/Users/laura/....` is the location of the `README.adoc` file that you are editing:
+
+    `docker run --name asciidoctor -it -v /Users/laura/github/openliberty/openliberty.io/src/main/content/guides/guide-rest-intro:/documents/asciidoctor/docker-asciidoctor asciidoctor/docker-asciidoctor`
+
+    The Docker container starts and in your terminal a bash session starts (you are now inside the Docker container).
+4. In the terminal, move to the directory in the Docker container that is mapped to the location of your `README.adoc` file: `cd asciidoctor/docker-asciidoctor/` (I don't know why this doesn't happen automatically at the moment.)
+5. Run Asciidoctor to transform the `README.adoc` file to HTML: `asciidoctor README.adoc`
+6. On your local computer, you should now see a new file called `README.html` in the same directory as the `README.adoc` file. Open the `README.HTML` file in a web browser. Ta-da!
+7. Keep editing the `README.adoc` file. Whenever you want to check it in the browser, in the terminal just re-run `asciidoctor README.adoc`, then press F5 to refresh the HTML page in your web browser.
+
+If you want to stop the Docker container:
+
+1. In the terminal, leave the bash session in the Docker container: `exit`.
+2. Stop the Docker container: `docker stop asciidoctor`
+3. To start the Docker container again next time: `docker start asciidoctor`
