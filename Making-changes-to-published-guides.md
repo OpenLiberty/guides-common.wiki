@@ -13,7 +13,7 @@
   2. Ideally, check the guide in [a local test website](https://github.com/OpenLiberty/guides-common/wiki/How-to-set-up-your-local-test-website). Doing this shows you the formatting and style of the end result.
 
 
-### Publish your changes
+## Publish your changes
 
 When you're happy with how your changes look in the test site, you can create a pull request to push them back to the main GitHub repository.
 
