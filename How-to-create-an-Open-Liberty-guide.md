@@ -26,7 +26,7 @@ If the guide is introductory, make sure it explains the basic concepts of the te
 The aim is to get the user doing something as quickly as possible. We do this in two ways:
 
 * Provide a `start` directory in the repository.
-    This contains files that the user needs to run the sample code but aren't relevant to the topic of the guide. For example, the [Maven guide](https://openliberty.io/guides/maven-intro.html) provides all the Java class files in the `start` directory because writing a Java class is not the focus of the guide. In other guides, the Maven `pom.xml` file is provided in the `start` directory because that isn't the focus of those guides.
+    This contains files that the user needs to run the sample code but aren't relevant to the topic of the guide. For example, the [Maven guide](https://openliberty.io/guides/maven-intro.html) provides all the Java class files in the `start` directory because writing a Java class is not the focus of the guide. In other guides, the Maven `pom.xml` file is provided in the `start` directory because that isn't the focus of those guides. When the user has completed all the tasks in the guide text, their project should be identical to the project in the `finish` project.
 * Make sure the user can run some sample code as soon as possible.
     For example, in the REST guide, the user learns how to write tests for the app after having first run the basic code to see how it works.
 
