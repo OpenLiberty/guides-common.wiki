@@ -18,8 +18,10 @@ Each [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHu
 
 What? | Who? | How?
 ------------ | ------------- | -------------
-The guide transforms to HTML correctly without any errors. | Author. | [Install and run Asciidoctor]()
-The guide content looks right on the Open Liberty website. | Author or pull request reviewer. | [Install and run a local test website]()
+The guide transforms to HTML correctly without any errors only. | Author. | [Install and run Asciidoctor]()
+The guide transforms to HTML correctly *and* the content looks right on the Open Liberty website. | Author or pull request reviewer. | [Install and run a local test website]()
+
+Ideally, authors should take the second approach but the first approach is quicker to work with whilst editing, and there's slightly less setup involved.
 
 ## Publish your changes
 
