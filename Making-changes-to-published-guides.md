@@ -10,10 +10,14 @@ Each [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHu
     You should now have a directory called `guide-rest-intro` in your current location (`/Users/laura/github/openliberty/openliberty.io/src/main/content/guides`).
 2. In the terminal: `cd guide-rest-intro`. This is the guide. The `README.adoc` file contains the guide text.
 3. Edit the README.adoc file using [Asciidoc](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/).
-4. Test your changes:
-  1. At minimum, run Asciidoctor against the README.adoc file to generate the HTML version. Doing this checks that the file transforms to HTML and none of the tagging is broken. But the formatting and style won't look exactly like the end result.
-  2. Ideally, check the guide in [a local test website](https://github.com/OpenLiberty/guides-common/wiki/How-to-set-up-your-local-test-website). Doing this shows you the formatting and style of the end result.
+4. Test your changes.
 
+## Testing your guide changes
+
+What? | Who? | How?
+------------ | ------------- | -------------
+The guide transforms to HTML correctly without any errors. | Author. | [Install and run Asciidoctor]()
+The guide content looks right on the Open Liberty website. | Author or pull request reviewer. | [Install and run a local test website]()
 
 ## Publish your changes
 
