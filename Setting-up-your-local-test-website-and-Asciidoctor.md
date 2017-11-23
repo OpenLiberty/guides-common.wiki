@@ -2,8 +2,8 @@ When you make a change to a guide on the Open Liberty website, test that the gui
 
 What? | How?
 ------------ | -------------
-Check the guide transforms to HTML correctly without any errors. | [Install and run Asciidoctor on your computer]() OR [Run Asciidoctor using Docker]()
-Check the guide transforms to HTML correctly *and* the content looks right on the Open Liberty website. | [Install and run a local test website]() OR [Install and run a local test website using Docker]()
+Check the guide transforms to HTML correctly without any errors. | Install and run Asciidoctor on your computer OR run Asciidoctor using Docker
+Check the guide transforms to HTML correctly *and* the content looks right on the Open Liberty website. | Install and run a local test website OR install and run a local test website using Docker
 
 You can install the test software on your computer directly or you can install Docker and use the preinstalled Docker image so that you don't have to install all the pre-requisite software.
 
