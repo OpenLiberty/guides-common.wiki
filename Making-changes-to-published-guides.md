@@ -2,7 +2,7 @@ Found a mistake or something that could be clearer in one of the published guide
 
 Each [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub repository. For example, the [Creating a RESTful web service guide](https://openliberty.io/guides/rest-intro.html) lives in the [openliberty/guide-rest-intro](https://github.com/OpenLiberty/guide-rest-intro) repository. In the repository is both the text of the guide (in the README.adoc) and the sample code (in the `start` and `finish` directories).
 
-## Editing guides (repeat for each guide)
+## Editing guides
 
 1. On the GitHub.com website, fork the repository of the guide you want to edit:
   1. Log into your GitHub.com account.
