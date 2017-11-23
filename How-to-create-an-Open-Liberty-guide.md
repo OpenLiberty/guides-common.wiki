@@ -56,4 +56,8 @@ Use Asciidoctor to build the HTML locally; this is what the website will use and
 ### Creating a guide
 
 * Create a repository - TBC - for now, just create a public repo on your account
-* [Test your guide](/OpenLiberty/guides-common/wiki/Testing-your-guide)
+* [Test your guide](/OpenLiberty/guides-common/wiki/How-to-set-up-your-local-test-website-and-Asciidoctor)
+
+### Provide an update to an already published guide
+
+See: [Making changes to published guides](https://github.com/OpenLiberty/guides-common/wiki/Making-changes-to-published-guides)
