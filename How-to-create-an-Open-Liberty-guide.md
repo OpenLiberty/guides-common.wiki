@@ -1,15 +1,15 @@
 This is a working draft that we're compiling to produce some nice, simple guidance to creating Open Liberty guides.
 
-### Exemplar guide
+## Example guide
 Published guides on openliberty.io are examples that can be referenced. Specifically, start with the [REST guide](https://openliberty.io/guides/rest-intro.html).
 
-### Know your audience!
+## Know your audience!
 
 That.
 
 If the guide is introductory, make sure it explains the basic concepts of the technology. Test it out on someone who is new to the technology to make sure you haven't missed anything. Equally, don't include unnecessary information that doesn't help them to learn about the technology - that's just confusing and overwhelming.
 
-### Guide structure
+## Guide structure
 
 The aim is to get the user doing something as quickly as possible. We do this in two ways:
 
@@ -22,7 +22,7 @@ Overall, the guide should help the user learn about the technology that is the f
 
 A template adoc for the guides is [here](https://github.com/OpenLiberty/guides-common/blob/master/template.adoc) - View the template in an editor or as raw text and see the comments for instructions and details.
 
-### How guides will be written
+## How guides will be written
 
 Each guide is hosted in a separate GitHub repository. One of the first instructions in the guide is to do a `git clone`, so it is important that this is fast and focused on the guide being used. The repository is called `guide-<short name for guide>`. For example, `guide-rest-intro`. The repository contains a `start` folder, a `finish` folder, and a `README.adoc`. The `start` folder is the starting point for running through the guide. That folder, plus the instructions, should result in the code in the `finish` folder. 
 
@@ -33,7 +33,7 @@ Use Asciidoctor to build the HTML locally; this is what the website will use and
 - [AsciiDoc Syntax Quick Guide](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/)
 - [AsciiDoc User Guide](http://asciidoctor.org/docs/user-manual/)
 
-### Review process
+## Review process
 
 1. Guide and related assets are created
 2. Review by a committer for content and structure
@@ -41,11 +41,11 @@ Use Asciidoctor to build the HTML locally; this is what the website will use and
 4. Review and editing for language
 5. Review and walkthrough by a non-SME (e.g. new user, less experienced person) to ensure the guide works, and that the structure makes sense and is usable.
 
-### Creating a guide
+## Creating a guide
 
-* Create a repository - TBC - for now, just create a public repo on your account
+* Create a public repo on your own GitHub account to work on the draft guide
 * [Test your guide](/OpenLiberty/guides-common/wiki/How-to-set-up-your-local-test-website-and-Asciidoctor)
 
-### Provide an update to an already published guide
+## Provide an update to an already published guide
 
 See: [Making changes to published guides](https://github.com/OpenLiberty/guides-common/wiki/Making-changes-to-published-guides)
