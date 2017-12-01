@@ -1,3 +1,5 @@
+(Written in Markdown but needs converting to Asciidoc for ease of editing.)
+
 When you make a change to a guide on the Open Liberty website, test that the guide displays correctly before you publish the change.
 
 What? | How?
