@@ -1,3 +1,5 @@
+(Written in Markdown but needs converting to Asciidoc for ease of editing.)
+
 Found a mistake or something that could be clearer in one of the published guides? Here's how to make and publish a change.
 
 Each [Open Liberty guide](https://openliberty.io/guides/) lives in its own GitHub repository. For example, the [Creating a RESTful web service guide](https://openliberty.io/guides/rest-intro.html) lives in the [openliberty/guide-rest-intro](https://github.com/OpenLiberty/guide-rest-intro) repository. In the repository is both the text of the guide (in the README.adoc) and the sample code (in the `start` and `finish` directories).
