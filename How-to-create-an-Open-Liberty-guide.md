@@ -1,3 +1,5 @@
+(Written in Markdown but needs converting to Asciidoc for ease of editing.)
+
 This is a working draft that we're compiling to produce some nice, simple guidance to creating Open Liberty guides.
 
 ## Example guide
