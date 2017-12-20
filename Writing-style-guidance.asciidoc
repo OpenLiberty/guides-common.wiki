@@ -73,7 +73,7 @@ Use common contractions (e.g. it's) but don't use weird, clumsy ones (e.g. would
 
 Why?
 
-It makes the writing more conversational and less dry.
+It makes the writing more conversational and less dry. "Let's" can https://openliberty.io/guides/rest-intro.html[make the text more sympathetic] but use it sparingly because it could just be patronising if used a lot.
 
 Examples:
 
