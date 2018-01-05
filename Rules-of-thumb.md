@@ -16,14 +16,17 @@ Can be separated into multiple listing blocks:
 
 Never list any utility classes/files/etc. These are meant to help with the main implementation, so there is no need to cover them in detail. Instead, mention that they exist, briefly state what they are used for, and tell the user where they can find them. Add detailed comments into these files so if a user does become curious about them, then they can read these comments for good reference. Example:
 ```
-Finally, we are giving you two utility components: a `InventoryUtil` class and the `JsonMessages` enum.
-Both of these can be found under `src/main/java/io/openliberty/guides/microprofile/util`.
+Finally, we are giving you two utility components: a `InventoryUtil` 
+class and the `JsonMessages` enum. Both of these can be found under 
+`src/main/java/io/openliberty/guides/microprofile/util`.
 
-- The `InventoryUtil` class is responsible for communicating with the `system` service to retrieve JVM
-system properties for a particular host that exposes them. Read the Javadoc provided in this class for
+- The `InventoryUtil` class is responsible for communicating with 
+the `system` service to retrieve JVM system properties for a particular 
+host that exposes them. Read the Javadoc provided in this class for
 more information about its methods.
-- The `JsonMessages` enum is used to build JSON Java objects for various error cases. Currently its
-only used to build an error JSON whenever a particular host does not exist or is not running the `system` service.
+- The `JsonMessages` enum is used to build JSON Java objects for various 
+error cases. Currently its only used to build an error JSON whenever a 
+particular host does not exist or is not running the `system` service.
 ```
 
 ## Styling listing blocks
@@ -61,7 +64,8 @@ Example of large listing block:
 
 Using "we" good:
 ```
-We also provided the <file1> and <file2> files for your convenience. You can find these under <path>. Feel free to read through them for reference.
+We also provided the <file1> and <file2> files for your convenience. 
+You can find these under <path>. Feel free to read through them for reference.
 ```
 
 Using "we" bad:
@@ -76,7 +80,8 @@ Let's break this down..."
 
 Using "let's" bad:
 ```
-Let's implement the <class> class.... Next, let's implement the <class> class... Finally, let's implement ...
+Let's implement the <class> class.... Next, let's implement 
+the <class> class... Finally, let's implement ...
 ```
 
 # Other
