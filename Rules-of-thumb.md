@@ -75,7 +75,7 @@ Next, we'll create the test class.
 
 Using "let's" good:
 ```
-Let's break this down..."
+Let's break this down...
 ```
 
 Using "let's" bad:
