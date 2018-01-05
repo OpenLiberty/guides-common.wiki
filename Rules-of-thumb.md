@@ -6,23 +6,62 @@ If a piece of code can be removed from your class/file/whatever without breaking
 
 Must be in a single listing block:
 - classes where methods depend on each other
-- small class
+- small classes
 
 Can be separated into multiple listing blocks:
 - JUnit class (separate each test case)
 - build files (Maven, Gradle, etc)
 
-## Things you should not list
+## Things you should not put in listing blocks
 
 Never list any utility classes/files/etc. These are meant to help with the main implementation, so there is no need to cover them in detail. Instead, mention that they exist, briefly state what they are used for, and tell the user where they can find them. Add detailed comments into these files so if a user does become curious about them, then they can read these comments for good reference.
 
+## Styling listing blocks
+
+- Add `role="no_copy"` to listing blocks that shouldn't need to be copied by the user.
+- Don't prepend `$` to the start of all commands in listing blocks. **UNLESS** the command output is also included in the same listing block. Example:
+```
+$ docker ps
+CONTAINER ID        IMAGE               CREATED             STATUS              NAMES
+2720cea71700        ol-runtime          2 seconds ago       Up 1 second         rest-app
+```
+
 # Explaining code
 
-- If your listing block is small and does only one function (ex. Maven dependency), then just explain what it does underneath.
+- If your listing block is small and does only one function (ex. Maven dependency, JUnit test case, etc.), then just explain what it does underneath.
 - If your listing block is large and cannot be separated into smaller bits, then refer to pieces of code via method names, class names, annotations, etc. If a piece of code cannot be referred to by some general name, then it can be listed again for clarity. However, try to not list pieces of code that are more than 3 lines long.
 
 Example of small listing block:
-![](https://imgur.com/a/TYDLl)
+![](https://i.imgur.com/t2cyC09.png)
 
 Example of large listing block:
-![](https://imgur.com/a/9mRgL)
+![](https://i.imgur.com/cILjnyH.png)
+
+# Language
+
+- Try to always write in present tense. The only exception here is when a user is yet to do something (ex. "You will learn").
+- Using "we" is allowed, but it should be used sparingly; ie. don't write from the "we" perspective.
+- Using "let's" is allowed, but it should be used sparingly; ie. don't write "Next, let's implement..." over and over again.
+
+Using "we" good:
+```
+We also provided the <file1> and <file2> files for your convenience. You can find these under <path>. Feel free to read through them for reference.
+```
+
+Using "we" bad:
+```
+Next, we'll create the test class.
+```
+
+Using "let's" good:
+```
+Let's break this down..."
+```
+
+Using "let's" bad:
+```
+Let's implement the <class> class.... Next, let's implement the <class> class... Finally, let's implement ...
+```
+
+# Other
+- Don't use \`\` in section headers; ie. don't write "Creating `filename` class" but instead write "Creating filename class"
