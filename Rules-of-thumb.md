@@ -28,7 +28,13 @@ only used to build an error JSON whenever a particular host does not exist or is
 
 ## Styling listing blocks
 
-- Add `role="no_copy"` to listing blocks that shouldn't need to be copied by the user.
+- Add `role="no_copy"` to listing blocks that shouldn't need to be copied by the user. Example:
+```
+[source, role="no_copy"]
+----
+blah blah blah
+----
+```
 - Don't prepend `$` to the start of all commands in listing blocks. **UNLESS** the command output is also included in the same listing block. Example:
 ```
 $ docker ps
