@@ -94,7 +94,7 @@ The guide repository must contain (at least) the following files/directories:
 Additional things:
 - `.gitignore` if necessary should be in the root of the repository.
 - `.gitkeep` is necessary should be in each directory that is meant to be empty.
-- `resources` directory if necessary should be placed in the root of the repository to store any image or other resources that are needed to compile the asciidoc.
+- `resources` directory if necessary should be placed in the root of the repository to store any images or other resources that are needed to compile the asciidoc.
 
 # Other
 - Don't use \`\` in section headers; ie. don't write "Creating `filename` class" but instead write "Creating filename class"
