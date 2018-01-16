@@ -89,7 +89,7 @@ The guide repository must contain (at least) the following files/directories:
 - `start` directory containing the starting point of the guide with all the base code the user needs. This may include the base application, any utility components, etc.
 - `finish` directory containing the finished application/what the user will build. A user must be able to go into this directory and execute a build without any failures.
 - `README.adoc` file (this is your actual guide asciidoc).
-- `LISCENCE` file.
+- `LICENCE` file.
 
 Additional things:
 - `.gitignore` if necessary should be in the root of the repository.
