@@ -84,5 +84,17 @@ Let's implement the <class> class.... Next, let's implement
 the <class> class... Finally, let's implement ...
 ```
 
+# What to commit
+The guide repository must contain (at least) the following files/directories:
+- `start` directory containing the starting point of the guide with all the base code the user needs. This may include the base application, any utility components, etc.
+- `finish` directory containing the finished application/what the user will build. A user must be able to go into this directory and execute a build without any failures.
+- `README.adoc` file (this is your actual guide asciidoc).
+- `LISCENCE` file.
+
+Additional things:
+- `.gitignore` if necessary should be in the root of the repository.
+- `.gitkeep` is necessary should be in each directory that is meant to be empty.
+- `resources` directory if necessary should be placed in the root of the repository to store any image or other resources that are needed to compile the asciidoc.
+
 # Other
 - Don't use \`\` in section headers; ie. don't write "Creating `filename` class" but instead write "Creating filename class"
