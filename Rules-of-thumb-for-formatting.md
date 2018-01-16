@@ -96,5 +96,83 @@ Additional things:
 - `.gitkeep` is necessary should be in each directory that is meant to be empty.
 - `resources` directory if necessary should be placed in the root of the repository to store any images or other resources that are needed to compile the asciidoc.
 
+Example of `start` directory:
+```
+start
+├── pom.xml
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── io
+    │   │       └── openliberty
+    │   │           └── guides
+    │   │               └── rest
+    │   │                   ├── inventory
+    │   │                   │   └── .gitkeep
+    │   │                   ├── system
+    │   │                   │   ├── PropertiesResource.java
+    │   │                   │   └── SystemApplication.java
+    │   │                   └── util
+    │   │                       ├── InventoryUtil.java
+    │   │                       └── JsonMessages.java
+    │   ├── liberty
+    │   │   └── config
+    │   │       └── server.xml
+    │   └── webapp
+    │       ├── META-INF
+    │       │   └── MANIFEST.MF
+    │       ├── WEB-INF
+    │       │   └── web.xml
+    │       └── index.html
+    └── test
+        └── java
+            └── it
+                └── io
+                    └── openliberty
+                        └── guides
+                            └── rest
+                                └── .gitkeep
+```
+
+Example of `finish` directory:
+```
+finish
+├── pom.xml
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── io
+    │   │       └── openliberty
+    │   │           └── guides
+    │   │               └── rest
+    │   │                   ├── inventory
+    │   │                   │   ├── InventoryApplication.java
+    │   │                   │   ├── InventoryManager.java
+    │   │                   │   └── InventoryResource.java
+    │   │                   ├── system
+    │   │                   │   ├── PropertiesResource.java
+    │   │                   │   └── SystemApplication.java
+    │   │                   └── util
+    │   │                       ├── InventoryUtil.java
+    │   │                       └── JsonMessages.java
+    │   ├── liberty
+    │   │   └── config
+    │   │       └── server.xml
+    │   └── webapp
+    │       ├── META-INF
+    │       │   └── MANIFEST.MF
+    │       ├── WEB-INF
+    │       │   └── web.xml
+    │       └── index.html
+    └── test
+        └── java
+            └── it
+                └── io
+                    └── openliberty
+                        └── guides
+                            └── rest
+                                └── EndpointTest.java
+```
+
 # Other
 - Don't use \`\` in section headers; ie. don't write "Creating `filename` class" but instead write "Creating filename class"
