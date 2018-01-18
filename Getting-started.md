@@ -90,6 +90,46 @@ the <class> class... Finally, let's implement ...
 3. A common directory `src/io/openliberty/guides/common` is to be used to keep any common files for all modules.
 4. Continuing from (3), each module may overwrite the common files under the `common` directory or have its own utility files. These must be stored under the `util` directory under the module directory; ie. `src/io/openliberty/guides/inventory/util`.
 
+Example:
+```
+finish
+├── pom.xml
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── io
+    │   │       └── openliberty
+    │   │           └── guides
+    │   │               ├── common
+    │   │               │   └── JsonMessages.java
+    │   │               ├── inventory
+    │   │               │   ├── InventoryApplication.java
+    │   │               │   ├── InventoryManager.java
+    │   │               │   ├── InventoryResource.java
+    │   │               │   └── util
+    │   │               │       └── InventoryUtil.java
+    │   │               └── system
+    │   │                   ├── PropertiesResource.java
+    │   │                   └── SystemApplication.java
+    │   ├── liberty
+    │   │   └── config
+    │   │       └── server.xml
+    │   └── webapp
+    │       ├── META-INF
+    │       │   └── MANIFEST.MF
+    │       ├── WEB-INF
+    │       │   └── web.xml
+    │       └── index.html
+    └── test
+        └── java
+            └── it
+                └── io
+                    └── openliberty
+                        └── guides
+                            └── inventory
+                                └── EndpointTest.java
+```
+
 # What to commit
 The guide repository must contain (at least) the following files/directories:
 - `start` directory containing the starting point of the guide with all the base code the user needs. This may include the base application, any utility components, etc.
