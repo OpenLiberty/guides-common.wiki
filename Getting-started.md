@@ -45,17 +45,6 @@ CONTAINER ID        IMAGE               CREATED             STATUS              
 2720cea71700        ol-runtime          2 seconds ago       Up 1 second         rest-app
 ```
 
-# Explaining code
-
-- If your listing block is small and does only one function (ex. Maven dependency, JUnit test case, etc.), then just explain what it does underneath.
-- If your listing block is large and cannot be separated into smaller bits, then refer to pieces of code via method names, class names, annotations, etc. If a piece of code cannot be referred to by some general name, then it can be listed again for clarity. However, try to not list pieces of code that are more than 3 lines long.
-
-Example of small listing block:
-![](https://i.imgur.com/t2cyC09.png)
-
-Example of large listing block:
-![](https://i.imgur.com/cILjnyH.png)
-
 # Language
 
 - Try to always write in present tense. The only exception here is when a user is yet to do something (ex. "You will learn").
