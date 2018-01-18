@@ -106,15 +106,14 @@ start
     │   │   └── io
     │   │       └── openliberty
     │   │           └── guides
-    │   │               └── rest
-    │   │                   ├── inventory
-    │   │                   │   └── .gitkeep
-    │   │                   ├── system
-    │   │                   │   ├── PropertiesResource.java
-    │   │                   │   └── SystemApplication.java
-    │   │                   └── util
-    │   │                       ├── InventoryUtil.java
-    │   │                       └── JsonMessages.java
+    │   │               ├── common
+    │   │               │   └── JsonMessages.java
+    │   │               ├── inventory
+    │   │               │   └── util
+    │   │               │       └── InventoryUtil.java
+    │   │               └── system
+    │   │                   ├── PropertiesResource.java
+    │   │                   └── SystemApplication.java
     │   ├── liberty
     │   │   └── config
     │   │       └── server.xml
@@ -130,7 +129,7 @@ start
                 └── io
                     └── openliberty
                         └── guides
-                            └── rest
+                            └── inventory
                                 └── .gitkeep
 ```
 
@@ -144,17 +143,17 @@ finish
     │   │   └── io
     │   │       └── openliberty
     │   │           └── guides
-    │   │               └── rest
-    │   │                   ├── inventory
-    │   │                   │   ├── InventoryApplication.java
-    │   │                   │   ├── InventoryManager.java
-    │   │                   │   └── InventoryResource.java
-    │   │                   ├── system
-    │   │                   │   ├── PropertiesResource.java
-    │   │                   │   └── SystemApplication.java
-    │   │                   └── util
-    │   │                       ├── InventoryUtil.java
-    │   │                       └── JsonMessages.java
+    │   │               ├── common
+    │   │               │   └── JsonMessages.java
+    │   │               ├── inventory
+    │   │               │   ├── InventoryApplication.java
+    │   │               │   ├── InventoryManager.java
+    │   │               │   ├── InventoryResource.java
+    │   │               │   └── util
+    │   │               │       └── InventoryUtil.java
+    │   │               └── system
+    │   │                   ├── PropertiesResource.java
+    │   │                   └── SystemApplication.java
     │   ├── liberty
     │   │   └── config
     │   │       └── server.xml
@@ -170,7 +169,7 @@ finish
                 └── io
                     └── openliberty
                         └── guides
-                            └── rest
+                            └── inventory
                                 └── EndpointTest.java
 ```
 
