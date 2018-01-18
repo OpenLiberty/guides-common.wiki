@@ -84,6 +84,12 @@ Let's implement the <class> class.... Next, let's implement
 the <class> class... Finally, let's implement ...
 ```
 
+# Project structure
+1. Main build file (`pom.xml`, `gradle.build`) in the guide root directory.
+2. Each module is to be under its own directory under `src/io/openliberty/guides/`. For example, `src/io/openliberty/guides/inventory`.
+3. A common directory `src/io/openliberty/guides/common` is to be used to keep any common files for all modules.
+4. Continuing from (3), each module may overwrite the common files under the `common` directory or have its own utility files. These must be stored under the `util` directory under the module directory; ie. `src/io/openliberty/guides/inventory/util`.
+
 # What to commit
 The guide repository must contain (at least) the following files/directories:
 - `start` directory containing the starting point of the guide with all the base code the user needs. This may include the base application, any utility components, etc.
