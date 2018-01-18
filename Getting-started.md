@@ -45,6 +45,10 @@ CONTAINER ID        IMAGE               CREATED             STATUS              
 2720cea71700        ol-runtime          2 seconds ago       Up 1 second         rest-app
 ```
 
+# Explaining the code
+
+Please refer to pieces of code via method names, class names, annotations, etc. If a piece of code cannot be referred to by some general name, then it can be listed again for clarity. However, try to not list pieces of code that are more than 3 lines long.
+
 # Language
 
 - Try to always write in present tense. The only exception here is when a user is yet to do something (ex. "You will learn").
