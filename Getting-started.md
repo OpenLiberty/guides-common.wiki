@@ -82,7 +82,7 @@ the <class> class... Finally, let's implement ...
 2. Each module is to be under its own directory under `src/io/openliberty/guides/`. For example, `src/io/openliberty/guides/inventory`.
 3. A common directory `src/io/openliberty/guides/common` is to be used to keep any common files for all modules.
 4. Continuing from (3), each module may overwrite the common files under the `common` directory or have its own utility files. These must be stored under the `util` directory under the module directory; ie. `src/io/openliberty/guides/inventory/util`.
-5. Create all the directories for the user but **NOT** the files. In order to commit an empty directory got git, place an empty file into it called `.gitkeep`
+5. Create all the directories for the user but **NOT** the files. In order for git to track empty directories, place an empty file into them called `.gitkeep`
 
 Example:
 ```
