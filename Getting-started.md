@@ -116,10 +116,6 @@ finish
                                 └── EndpointTest.java
 ```
 
-## Other
-- Keep to 100 characters per line for readability both online (website) or in editors
-- Use spaces not tabs
-
 # What to commit
 The guide repository must contain (at least) the following files/directories:
 - `start` directory containing the starting point of the guide with all the base code the user needs. This may include the base application, any utility components, etc.
@@ -211,3 +207,5 @@ finish
 
 # Other
 - Don't use \`\` in section headers; ie. don't write "Creating `filename` class" but instead write "Creating filename class"
+- Keep to 100 characters per line for readability both online (website) or in editors
+- Use spaces not tabs
