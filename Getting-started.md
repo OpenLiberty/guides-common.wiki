@@ -116,7 +116,7 @@ finish
                                 └── EndpointTest.java
 ```
 
-# Project structure
+## Other
 - Keep to 100 characters per line for readability both online (website) or in editors
 - Use spaces not tabs
 
