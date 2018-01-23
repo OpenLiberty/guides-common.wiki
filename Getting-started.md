@@ -207,5 +207,5 @@ finish
 
 # Other
 - Don't use \`\` in section headers; ie. don't write "Creating `filename` class" but instead write "Creating filename class"
-- Keep to 100 characters per line for readability both online (website) or in editors
-- Use spaces not tabs
+- Wrap lines at 100 characters. This is required to maintain readability in editors and on the website.
+- Use spaces instead of tabs for indentation.
