@@ -2,7 +2,7 @@ The following are general rules of thumb that will help you write concise, good 
 
 # Listing blocks (code snippets, output, etc.)
 
-Put everything in single listing blocks. A new layout is the new works which make everything look pretty :) Don't worry about extremely long code snippets, it won't be a problem once the new layout is implemented.
+Put everything in single listing blocks. A new layout is the new works which will make everything look pretty :) Don't worry about extremely long code snippets, it won't be a problem once this new layout is implemented.
 
 ## Things you should not put in listing blocks
 
