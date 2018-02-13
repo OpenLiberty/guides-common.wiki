@@ -41,6 +41,13 @@ CONTAINER ID        IMAGE               CREATED             STATUS              
 
 You can refer to pieces of code form your listing block via method names, class names, annotations, etc. If a piece of code cannot be referred to by some general name, then it can be listed again for clarity. However, try to not list pieces of code that are more than 3 lines long.
 
+Where extending a file from an earlier guide, take the following approach:
+1.  Don't include the file in the start directory
+2.  Provide the whole file in the guide instructions
+3.  Instruct the reader to create the file in the start directory
+4.  Only describe the pieces relevant to the guide
+5.  Reference the guide where the rest of the code is described
+
 # Language
 
 - Try to always write in present tense. The only exception here is when a user is yet to do something (ex. "You will learn").
