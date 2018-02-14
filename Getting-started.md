@@ -223,4 +223,4 @@ assertEquals("Message here", expected, actual)
 # Other
 - Don't use \`\` in section headers; ie. don't write "Creating `filename` class" but instead write "Creating filename class"
 - Wrap lines at 100 characters. This is required to maintain readability in editors and on the website.
-- Use spaces instead of tabs for indentation.
+- Use 4 spaces instead of tabs for indentation
