@@ -212,6 +212,14 @@ finish
                                 └── EndpointTest.java
 ```
 
+# Writing tests
+- When using the `assertEquals()` method, always define the expected and actual results as separate variable. For example:
+```
+int expected = 3;
+int actual = <your code>;
+assertEquals("Message here", expected, actual)
+```
+
 # Other
 - Don't use \`\` in section headers; ie. don't write "Creating `filename` class" but instead write "Creating filename class"
 - Wrap lines at 100 characters. This is required to maintain readability in editors and on the website.
