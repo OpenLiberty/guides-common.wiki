@@ -48,6 +48,11 @@ Where extending a file from an earlier guide, take the following approach:
 4.  Only describe the pieces relevant to the guide
 5.  Reference the guide where the rest of the code is described
 
+Example:
+```
+Create the JAX-RS resource class in the src/main/java/io/openliberty/guides/rest/PropertiesResource.java file:
+```
+
 # Language
 
 - Try to always write in present tense. The only exception here is when a user is yet to do something (ex. "You will learn").
