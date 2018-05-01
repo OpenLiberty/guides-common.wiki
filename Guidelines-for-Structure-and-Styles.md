@@ -124,24 +124,6 @@ Why?
 It makes the writing more conversational and less dry. "Let's" can https://openliberty.io/guides/rest-intro.html[make the text more sympathetic] but use it sparingly because it could just be patronising if used a lot.
 
 Examples:
-
-(need examples)
-
-- Try to always write in present tense. The only exception here is when a user is yet to do something (ex. "You will learn").
-- Using "we" is allowed, but it should be used sparingly; ie. don't write from the "we" perspective.
-- Using "let's" is allowed, but it should be used sparingly; ie. don't write "Next, let's implement..." over and over again.
-
-Using "we" good:
-```
-We also provided the <file1> and <file2> files for your convenience. 
-You can find these under <path>. Feel free to read through them for reference.
-```
-
-Using "we" bad:
-```
-Next, we'll create the test class.
-```
-
 Using "let's" good:
 ```
 Let's break this down...
