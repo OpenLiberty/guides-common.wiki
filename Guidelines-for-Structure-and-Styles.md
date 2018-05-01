@@ -4,7 +4,7 @@ The following are general rules of thumb that will help you write concise, good 
 
 Put everything in single listing blocks. A new layout is the new works which will make everything look pretty :) Don't worry about extremely long code snippets, it won't be a problem once this new layout is implemented.
 
-## Things you should not put in listing blocks
+### Things you should not put in listing blocks
 
 Never list any utility classes/files/etc. These are meant to help with the main implementation, so there is no need to cover them in detail. Instead, mention that they exist, briefly state what they are used for, and tell the user where they can find them. Add detailed comments into these files so if a user does become curious about them, then they can read these comments for good reference. Example:
 ```
@@ -21,7 +21,7 @@ error cases. Currently its only used to build an error JSON whenever a
 particular host does not exist or is not running the `system` service.
 ```
 
-## Styling listing blocks
+### Styling listing blocks
 
 - Add `role="no_copy"` to listing blocks that shouldn't need to be copied by the user. Example:
 ```
@@ -37,7 +37,7 @@ CONTAINER ID        IMAGE               CREATED             STATUS              
 2720cea71700        ol-runtime          2 seconds ago       Up 1 second         rest-app
 ```
 
-## Explaining the code
+### Explaining the code
 
 You can refer to pieces of code form your listing block via method names, class names, annotations, etc. If a piece of code cannot be referred to by some general name, then it can be listed again for clarity. However, try to not list pieces of code that are more than 3 lines long.
 
@@ -55,7 +55,7 @@ Create the JAX-RS resource class in the src/main/java/io/openliberty/guides/rest
 
 # Language
 
-## Conciseness
+### Conciseness
 Edit. Edit. Edit. Whatever you write first will always include redundant words, sentences, or even paragraphs. So edit it down.
 
 Why?
@@ -65,13 +65,13 @@ Why?
 
 (needs examples of sentences or paragraphs re-written to be more concise)
 
-## Explain concepts clearly (but concisely)
+### Explain concepts clearly (but concisely)
 
 Explain any concepts that are the target audience (specific to the guide) is unlikely to understand already. This is one of the hardest parts. After you've removed all the redundant words, consider whether anything actually needs explaining more.
 
 (needs why and examples)
 
-## Tense
+### Tense
 
 Use the present tense almost all the time (including describing the functioning of some code when it's compiled, even though it's not strictly compiled yet). Only use the future tense when something is literally in the future when reading the guide.
 
@@ -85,7 +85,7 @@ Example:
 * No: The test class will use the properties to get the application details
 * Yes: https://openliberty.io/guides/rest-intro.html[You will learn how to build and test a simple REST service.]
 
-## Voice (active vs passive)
+### Voice (active vs passive)
 
 Write in an 'active voice'. Don't write like you were taught to write science reports at school.
 
@@ -100,7 +100,7 @@ Example:
 
 (needs better examples)
 
-## Pronouns
+### Pronouns
 
 Avoid using 'we' and 'I' in guides. Use 'you' when necessary but don't overdo it.
 
@@ -115,7 +115,7 @@ Examples:
 
 (needs better examples)
 
-## Contractions
+### Contractions
 
 Use common contractions (e.g. it's) but don't use weird, clumsy ones (e.g. wouldn't've).
 
