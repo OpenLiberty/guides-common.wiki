@@ -94,8 +94,6 @@ Example:
 * Yes: Implement the @GET annotated methods:
 * No: The @GET annotated methods are implemented in the following code:
 
-(needs better examples)
-
 ### Pronouns
 
 Avoid using 'we' and 'I' in guides. Use 'you' when necessary but don't overdo it.
@@ -116,7 +114,7 @@ Use common contractions (e.g. it's) but don't use weird, clumsy ones (e.g. would
 
 Why?
 
-It makes the writing more conversational and less dry. "Let's" can https://openliberty.io/guides/rest-intro.html[make the text more sympathetic] but use it sparingly because it could just be patronising if used a lot.
+It makes the writing more conversational and less dry. "Let's" can make the text more sympathetic but use it sparingly because it could just be patronising if used a lot.
 
 Examples:
 Using "let's" good:
