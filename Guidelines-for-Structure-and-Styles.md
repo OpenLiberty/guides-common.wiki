@@ -63,13 +63,9 @@ Why?
 * A long guide is off-putting to even the most eager reader.
 * You're wasting the user's time if they're reading words that don't add to their understanding. They're here to learn, not to read your prose.
 
-(needs examples of sentences or paragraphs re-written to be more concise)
-
 ### Explain concepts clearly (but concisely)
 
 Explain any concepts that are the target audience (specific to the guide) is unlikely to understand already. This is one of the hardest parts. After you've removed all the redundant words, consider whether anything actually needs explaining more.
-
-(needs why and examples)
 
 ### Tense
 
@@ -81,9 +77,9 @@ The future tense (in English, at least) makes for clumsy, cluttered sentences ("
 
 Example:
 
-* Yes: https://openliberty.io/guides/rest-intro.html[The test class uses the properties to get the application details]
+* Yes: The test class uses the properties to get the application details
 * No: The test class will use the properties to get the application details
-* Yes: https://openliberty.io/guides/rest-intro.html[You will learn how to build and test a simple REST service.]
+* Yes: You will learn how to build and test a simple REST service.
 
 ### Voice (active vs passive)
 
@@ -95,7 +91,7 @@ Passive sentences are often harder to read and understand. They're also often lo
 
 Example:
 
-* Yes: https://openliberty.io/guides/microprofile-intro.html[implement the @GET annotated methods:]
+* Yes: Implement the @GET annotated methods:
 * No: The @GET annotated methods are implemented in the following code:
 
 (needs better examples)
@@ -110,10 +106,9 @@ It's generally not clear who 'we' and 'I' are. In a blog post, which is more per
 
 Examples:
 
-* Yes: https://openliberty.io/guides/microprofile-intro.html[The fastest way to work through this guide is to clone the git repository and use the starting project that is provided in the start directory.]
+* Yes: The fastest way to work through this guide is to clone the git repository and use the starting project that is provided in the start directory.
 * No: We have provided some files for you to make this tutorial easier to consume so clone the git repository and...
 
-(needs better examples)
 
 ### Contractions
 
