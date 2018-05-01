@@ -20,7 +20,7 @@ OpenLiberty website: https://openliberty.io/guides/
 
 # Stage 4: Detailed steps to start creating a new guide:
 1) _**Researching**_ - When you first receive a new guide topic, first thing to do is researching about it.
-2) _**Creating issues**_ - Break down the guide and create issues under the epic of your topic.
+2) _**Creating issues**_ - Break down the guide and create issues under the epic of your topic in `guides-commons`
 3) _**Designing**_ - Design and show the prototype (better in code) to the team, get the approval from the architect so that you can proceed.
 4) _**Sizing**_ - Size your issues (estimate completion time/work).
 5) _**Creating a draft repo**_ - Create a draft guide repo named `draft-guide-{name}` in the public GitHub.
