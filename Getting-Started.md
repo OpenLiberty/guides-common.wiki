@@ -35,13 +35,13 @@ Make sure you follow the [Guidelines for Structure and Styles](https://github.co
 9) _**Writing the guide**_ - Write the guide in the README.adoc. 
 
 # Stage 5: Review process
-
+Each reviewer should sign off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Review-Checklist)
 1) **Peer Review** - Review by a member in the team
 2) **Content Review** - Review by the architect for the guide content
 3) **SME Review** - Review by SME for technical accuracy and feedback
 4) **User Review** - Review and walkthrough by a non-SME (e.g. new user, less experienced person) to ensure the guide works, and that the structure makes sense and is usable
 5) **ID Review** - Review and editing for language
-6) **Pre-publishing Test Review** - Review the final version of the guide before publishing, make sure code and guide work perfectly fine, check off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Pre-Publishing-Checklist)
+6) **Pre-publishing Test Review** - Review the final version of the guide before publishing, make sure code and guide work perfectly fine
 7) **Post-publishing Test Review** - Review the published guide, make sure everything displays properly
 
 For detailed descriptions about reviews: [link](https://github.com/OpenLiberty/guides-common/wiki/Review-Process)
