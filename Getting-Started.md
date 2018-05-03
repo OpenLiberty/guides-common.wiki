@@ -2,9 +2,9 @@ Welcome to the OpenLiberty Guides Team!
 
 # Stage 1: Setting up your computer
 
-1) Git - Know the Git Triangular Workflow and make sure it works on your local machine 
-2) Maven - Install it and know the basics
-3) Asciidoc - Install a text editor with the asciidoc compiler plugin, know the syntax
+1) [Git](https://help.github.com/articles/set-up-git/) - Know the Git Triangular Workflow and make sure it works on your local machine 
+2) [Maven](https://maven.apache.org/index.html) - Install it and know the basics
+3) [Asciidoc](https://asciidoctor.org/) - Install a text editor with the asciidoc compiler plugin, know the syntax
 
 # Stage 2: Trying out some existed guides (OPTIONAL)
 OpenLiberty website: https://openliberty.io/guides/
