@@ -44,7 +44,7 @@ Make sure you follow the [Guidelines for Structure and Styles](https://github.co
 6) **Pre-publishing Test Review** - Review the final version of the guide before publishing, make sure code and guide work perfectly fine
 7) **Post-publishing Test Review** - Review the published guide, make sure everything displays properly
 
-For detailed descriptions about reviews: [link](https://github.ibm.com/was-liberty/openliberty-guides-team/wiki/Review-Process-and-Requirements)
+For detailed descriptions about reviews: [link](https://github.com/OpenLiberty/guides-common/wiki/Review-Process)
 
 
 # Stage 6: Post-Publishing Maintainance
