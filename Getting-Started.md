@@ -51,3 +51,4 @@ For detailed descriptions about reviews: [link](https://github.com/OpenLiberty/g
 1) Fix any issues opened by the public as soon as possible.
 2) Update feature versions.
 3) Propagate updates from other guides accordingly.
+4) If you want to make changes to published guides, see the [link](https://github.com/OpenLiberty/guides-common/wiki/Making-changes-to-published-guides)
