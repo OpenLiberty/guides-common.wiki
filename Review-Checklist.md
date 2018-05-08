@@ -1,11 +1,5 @@
 **OL Guide   Checklist**
 
-General
-- [ ] Acrolink checker on draft (above 70 score)
-- [ ] Automated checking script (TBD)
-- [ ] Create an outline for the guide
-
-
 ID Critique
 
 - [ ] Easy to understand
@@ -66,7 +60,7 @@ User Review
 
 ID Review
 
-- [ ] Edit the text of the guide to follow IBM standards
+- [ ] Edit the text of the guide to follow the standards
  
 
 Pre-Publishing Tests
