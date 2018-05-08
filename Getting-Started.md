@@ -24,7 +24,9 @@ OpenLiberty website: https://openliberty.io/guides/
 3) _**Developing**_ - Develop code and write tests that are based on the project structure in the `guides-template` in your own workspace.
 4) _**Writing the guide**_ - Write a guide that follows the template.adoc in the `guides-template`.
 5) _**Updating the issue**_ - Update the issue that you created in step (1) for this guide, add the link that points to the repository that contains your complete draft of your guide, request for a member in the OpenLiberty team to review your guide.
+
 ============================================================================================================
+
 1) _**Creating the issue**_ - Get a guide's topic reviewed and approved, create an issue in `guides-commons`.
 2) _**Researching**_ - When you first receive a new guide topic, first thing to do is researching about it.
 3) _**Designing**_ - Design and show the prototype (better in code) to the team, get the approval from the architect so that you can proceed. Narrow down the design and focus of the guide content. Our guides generally have a working example scenario that is to be developed and tested automatically.
@@ -32,9 +34,6 @@ OpenLiberty website: https://openliberty.io/guides/
 (OPTIONAL) - Break down the guide and create issues under the main issue of your topic, size your issues (estimate completion time/work).
 5) _**Creating a draft repo**_ - Create a draft guide repo named `draft-guide-{name}` in the public GitHub.
 The draft repo should be a copy of the template repo to start with.  Get the basic project structure ready in your first commit.
-
-Make sure you follow the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles) before you proceed.
-
 6) _**Developing**_ - Develop code in the finish folder. 
 7) _**Testing**_ - Write tests in the finish folder.
 8) _**Getting Content Approval**_ - Ask the architect to review the code, only if the code meets requirements, proceed with next step. 
