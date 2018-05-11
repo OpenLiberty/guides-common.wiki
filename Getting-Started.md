@@ -23,21 +23,9 @@ OpenLiberty website: https://openliberty.io/guides/
 2) _**Cloning**_ - Clone the `guides-template` to your own workspace.
 3) _**Developing**_ - Develop code and write tests that are based on the project structure in the `guides-template` in your own workspace. Write a guide that follows the template.adoc in the `guides-template`.
 4) _**Updating the issue**_ - Update the issue that you created in step (1) for this guide, add the link that points to the repository that contains your complete draft of your guide, request for a member in the OpenLiberty team to approve your proposal. 
-5) _**Creating a draft repo**_ - Request to create a draft guide repo named `draft-guide-{name}` in the public GitHub. Create a pull request that contains your commits for the guide. Request for a member in the OpenLiberty team to review your guide. 
-6) _**Signing the license agreement**_ 
-============================================================================================================
-
-1) _**Creating the issue**_ - Get a guide's topic reviewed and approved, create an issue in `guides-commons`.
-2) _**Researching**_ - When you first receive a new guide topic, first thing to do is researching about it.
-3) _**Designing**_ - Design and show the prototype (better in code) to the team, get the approval from the architect so that you can proceed. Narrow down the design and focus of the guide content. Our guides generally have a working example scenario that is to be developed and tested automatically.
-4) _**Sizing**_
-(OPTIONAL) - Break down the guide and create issues under the main issue of your topic, size your issues (estimate completion time/work).
-5) _**Creating a draft repo**_ - Create a draft guide repo named `draft-guide-{name}` in the public GitHub.
-The draft repo should be a copy of the template repo to start with.  Get the basic project structure ready in your first commit.
-6) _**Developing**_ - Develop code in the finish folder. 
-7) _**Testing**_ - Write tests in the finish folder.
-8) _**Getting Content Approval**_ - Ask the architect to review the code, only if the code meets requirements, proceed with next step. 
-9) _**Writing the guide**_ - Write the guide in the README.adoc. 
+5) _**Signing the license agreement**_ ## 
+If you are contributing code changes via a pull request, you must signoff on the [Individual Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-individual.pdf) if you are doing this as part of your job you may also wish to get your employer to sign a CCLA [Corporate Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-corporate.pdf). Instructions how to sign and submit these agreements are located at the top of each document.
+6) _**Creating a pull request**_ - Request to create a draft guide repo named `draft-guide-{name}` in the public GitHub. After we obtain the signed CLA, you are welcome to open a pull request that contains your commits for the guide, and the team will be notified for review. 
 
 # Stage 5: Review process
 Each reviewer should sign off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Review-Checklist)
