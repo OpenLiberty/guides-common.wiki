@@ -15,8 +15,9 @@ OpenLiberty website: https://openliberty.io/guides/
 
 # Stage 3: Getting familiar with the writing style and principles
 ### Make sure you read the following wiki pages:
-1) Guidelines for Structure and Styles: [link](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles)
-2) Template of the guide: [link](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc)
+1) [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles)
+2) [Template of the guide](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc)
+3) [How to create an OL guide](https://github.com/OpenLiberty/guides-common/wiki/How-to-create-an-Open-Liberty-guide)
 
 # Stage 4: Detailed steps to start creating a new guide:
 1) _**Proposing a topic(Optional)**_ 
@@ -28,8 +29,7 @@ OpenLiberty website: https://openliberty.io/guides/
 4) _**Requesting for the approval**_ 
 - Open a new issue in the `guides-common`, add a link that points to the repository which contains your complete draft of your guide, request for a member in the OpenLiberty team to approve your proposal. 
 5) _**Signing the license agreement**_ 
-- You will contribute the guide via a pull request, so you must signoff on the [Individual Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-individual.pdf). 
-- If you are doing this as part of your job you may also wish to get your employer to sign a CCLA [Corporate Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-corporate.pdf). Instructions how to sign and submit these agreements are located at the top of each document.
+- You will contribute the guide via a pull request, so you must signoff on the [Individual Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-individual.pdf). If you are doing this as part of your job you may also wish to get your employer to sign a CCLA [Corporate Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-corporate.pdf). Instructions how to sign and submit these agreements are located at the top of each document.
 6) _**Creating a pull request**_ 
 - Request to create a draft guide repo named `draft-guide-{name}` in the public GitHub. After we obtain the signed CLA, you are welcome to open a pull request that contains your commits for the guide, and the team will be notified for review. 
 
