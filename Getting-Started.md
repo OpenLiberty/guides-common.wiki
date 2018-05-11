@@ -7,17 +7,34 @@ Welcome to the OpenLiberty Guides Team!
 3) [Asciidoc](https://asciidoctor.org/) - Install a text editor with the asciidoc compiler plugin, know the syntax
 
 # Stage 2: Trying out some existed guides (Optional)
-OpenLiberty website: https://openliberty.io/guides/
+Published guides on openliberty.io are examples that can be referenced.
+See our OpenLiberty website: https://openliberty.io/guides/
 
 ### Suggested order: 
 1) REST Guide: [link](https://openliberty.io/guides/rest-intro.html)
 2) MicroProfile Tutorial Series: [link](https://openliberty.io/guides/cdi-intro.html)
 
 # Stage 3: Getting familiar with the writing style and principles
-### Make sure you read the following wiki pages:
-1) [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles)
-2) [Template of the guide](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc)
-3) [How to create an OL guide](https://github.com/OpenLiberty/guides-common/wiki/How-to-create-an-Open-Liberty-guide)
+
+### Know your audience!
+
+If the guide is introductory, make sure it explains the basic concepts of the technology. Test it out on someone who is new to the technology to make sure you haven't missed anything. Equally, don't include unnecessary information that doesn't help them to learn about the technology - that's just confusing and overwhelming.
+
+### Guide structure and template
+
+The aim is to get the user doing something as quickly as possible. We do this in two ways:
+
+* Provide a `start` directory in the repository.
+    This contains files that the user needs to run the sample code but aren't relevant to the topic of the guide.  When the user has completed all the tasks in the guide text, their project should be identical to the project in the `finish` project.
+
+* Make sure the user can run some sample code as soon as possible.
+    For example, in the REST guide, the user learns how to write tests for the app after having first run the basic code to see how it works.
+
+A template of the guide for the guides is [here](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc).
+
+### Get to know the writing styles
+Make sure you read the following wiki pages: [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles)
+
 
 # Stage 4: Detailed steps to start creating a new guide:
 1) _**Proposing a topic(Optional)**_ 
