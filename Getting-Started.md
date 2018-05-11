@@ -19,12 +19,12 @@ OpenLiberty website: https://openliberty.io/guides/
 2) Template of the guide: [link](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc)
 
 # Stage 4: Detailed steps to start creating a new guide:
-1) _**Proposing a topic**_ Propose a topic of the guide, create an issue in `guides-commons` that describes the topic, get some feedback from the OpenLiberty team.
+1) _**Proposing a topic**(Optional)_ Propose a topic of the guide, create an issue in `guides-commons` that describes the topic, get some feedback from the OpenLiberty team.
 2) _**Cloning**_ - Clone the `guides-template` to your own workspace.
-3) _**Developing**_ - Develop code and write tests that are based on the project structure in the `guides-template` in your own workspace.
-4) _**Writing the guide**_ - Write a guide that follows the template.adoc in the `guides-template`.
-5) _**Updating the issue**_ - Update the issue that you created in step (1) for this guide, add the link that points to the repository that contains your complete draft of your guide, request for a member in the OpenLiberty team to review your guide.
-
+3) _**Developing**_ - Develop code and write tests that are based on the project structure in the `guides-template` in your own workspace. Write a guide that follows the template.adoc in the `guides-template`.
+4) _**Updating the issue**_ - Update the issue that you created in step (1) for this guide, add the link that points to the repository that contains your complete draft of your guide, request for a member in the OpenLiberty team to approve your proposal. 
+5) _**Creating a draft repo**_ - Request to create a draft guide repo named `draft-guide-{name}` in the public GitHub. Create a pull request that contains your commits for the guide. Request for a member in the OpenLiberty team to review your guide. 
+6) _**Signing the license agreement**_ 
 ============================================================================================================
 
 1) _**Creating the issue**_ - Get a guide's topic reviewed and approved, create an issue in `guides-commons`.
