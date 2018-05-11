@@ -30,7 +30,7 @@ The aim is to get the user doing something as quickly as possible. We do this in
 * Make sure the user can run some sample code as soon as possible.
     For example, in the REST guide, the user learns how to write tests for the app after having first run the basic code to see how it works.
 
-A template of the guide for the guides is [here](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc).
+Make sure to follow the [Template of the Guide](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc).
 
 ### Get to know the writing styles
 Make sure you read the following wiki pages: [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles)
