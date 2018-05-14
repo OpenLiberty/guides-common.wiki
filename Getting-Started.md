@@ -33,7 +33,7 @@ The aim is to get the user doing something as quickly as possible. We do this in
 Make sure to follow the [Template of the Guide](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc).
 
 ### Get to know the writing styles
-Make sure you read the following wiki pages: [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles)
+Make sure you read the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles)
 
 
 # Stage 4: Detailed steps to start creating a new guide:
