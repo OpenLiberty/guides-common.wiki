@@ -51,7 +51,9 @@ Make sure you read the [Guidelines for Structure and Styles](https://github.com/
 - Request to create a draft guide repo named `draft-guide-{name}` in the public GitHub. After we obtain the signed CLA, you are welcome to open a pull request that contains your commits for the guide, and the team will be notified for review. 
 
 # Stage 5: Review process
-Each reviewer should sign off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Review-Checklist)
+
+You should check off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Review-Checklist) before as self-review.
+
 1) **Peer Review(Optional)** - Review by a member in the team
 2) **Content Review(Optional)** - Review by the architect for the guide content
 3) **SME Review** - Review by SME for technical accuracy and feedback
@@ -61,7 +63,6 @@ Each reviewer should sign off items in this [checklist](https://github.com/OpenL
 7) **Post-publishing Test Review** - Review the published guide, make sure everything displays properly
 
 For detailed descriptions about reviews: [link](https://github.com/OpenLiberty/guides-common/wiki/Review-Process)
-
 
 # Stage 6: Post-Publishing Maintainance
 1) Fix any issues opened by the public as soon as possible.
