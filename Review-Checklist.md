@@ -5,8 +5,8 @@ Technical
 - [ ] Is the code following the best coding practices?
 - [ ] Is the code following the correct structure?
 - [ ] Is the overall guide content technical accurate? 
-- [ ] Is example with the right outcomes provided?
-- [ ] Is example with the wrong outcomes, if any, provided?
+- [ ] Are examples with the right outcomes provided?
+- [ ] Are examples with the wrong outcomes, if any, provided?
 
 
 Instructional
