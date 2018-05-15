@@ -12,12 +12,12 @@ Technical
 Instructional
 - [ ] Is the guide consistent with template and other guides?
 - [ ] Is the appearance (contents, headings, paragraphs, code snippets, outputs) of the guide on test site accurate? 
-- [ ] Can repo be cloned with no error?
-- [ ] Can finish directory run with no error?
-- [ ] After following the guide instructions, can start directory run with no error?
+- [ ] Can the repo be cloned with no error?
+- [ ] Can the `finish` directory run with no error?
+- [ ] After following the guide instructions, can the `start` directory run with no error?
 
-ID Critique
-- [ ] Is the guide free of typo or grammar mistakes? (check with a grammar checker)
+ID
+- [ ] Is the guide free of typos or grammar mistakes? (check with a grammar checker)
 - [ ] Is the guide easy to understand?
 - [ ] Is the title clearly described?
 - [ ] Is the abstract clearly described?
