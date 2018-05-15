@@ -52,7 +52,7 @@ Make sure you read the [Guidelines for Structure and Styles](https://github.com/
 
 # Stage 5: Review process
 
-You should check off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Review-Checklist) before as self-review.
+Before proceeding further, you should check off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Review-Checklist).
 
 1) **Peer Review(Optional)** - Review by a member in the team
 2) **Content Review(Optional)** - Review by the architect for the guide content
