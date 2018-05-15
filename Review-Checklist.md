@@ -1,10 +1,10 @@
 **OL Guide   Checklist**
 
 Technical 
-- [ ] Is the code technical accurate? 
+- [ ] Is the code technically accurate? 
 - [ ] Is the code following the best coding practices?
 - [ ] Is the code following the correct structure?
-- [ ] Is the overall guide content technical accurate? 
+- [ ] Is the overall guide content technically accurate? 
 - [ ] Are examples with the right outcomes provided?
 - [ ] Are examples with the wrong outcomes, if any, provided?
 
@@ -22,4 +22,4 @@ ID
 - [ ] Is the title clearly described?
 - [ ] Is the abstract clearly described?
 - [ ] Are objectives and outcomes clearly stated?
-- [ ] Do you ensure that description is not simply a restatement of the title?
+- [ ] Is the description not simply a restatement of the title?
