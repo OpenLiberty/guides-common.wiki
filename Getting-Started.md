@@ -6,7 +6,7 @@ Welcome to OpenLiberty!
 2) [Maven](https://maven.apache.org/index.html) - Install it and know the basics
 3) [Asciidoc](https://asciidoctor.org/) - Install a text editor with the asciidoc compiler plugin, know the syntax
 
-# Stage 2: Trying out some existed guides (Optional)
+# Stage 2: Trying out some existing guides (Optional)
 Published guides on openliberty.io are examples that can be referenced.
 See our OpenLiberty website: https://openliberty.io/guides/
 
