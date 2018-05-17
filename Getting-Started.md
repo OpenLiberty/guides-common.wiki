@@ -1,4 +1,4 @@
-Welcome to the OpenLiberty Guides Team!
+Welcome to OpenLiberty!
 
 # Stage 1: Setting up your computer
 
