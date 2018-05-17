@@ -55,7 +55,7 @@ Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to y
 
 3) _**Opening an issue**_ 
 
-Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) that describes the topic you write, add a link that points to the repository which contains your complete draft of your guide, contacting the OpenLiberty team. 
+Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) that describes the topic you write, add a link that points to the repository which contains your complete draft of your guide, contact the OpenLiberty team. 
 
 4) _**Signing the license agreement**_ 
 
