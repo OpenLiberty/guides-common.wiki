@@ -43,8 +43,14 @@ Make sure you read the [Guidelines for Structure and Styles](https://github.com/
 Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to your own workspace.
 
 2) _**Developing**_ 
+A. Creating your project [Finished]
+Develop code and write tests that are based on the project structure in the [guides-template](https://github.com/OpenLiberty/guides-template) in your own workspace. You will start by creating your project in the `finish` directory. This should be a very simple application that demonstrates the use of the topic you chose.
 
-Develop code and write tests that are based on the project structure in the [guides-template](https://github.com/OpenLiberty/guides-template) in your own workspace. Write a guide that follows the `template.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template).
+B. Separating your starter code [Start]
+Copy of the code from the `finish` directory to the `start` directory. You will now isolate the code that you want the user to focus on and remove them from the `start` directory. This would probably be whichever lines of code are essential to your topic.
+
+C. Writing your guide [README.adoc]
+Write a guide that follows the `template.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template). This is step is when you specifically explain the parts of code that you removed from Step B and explain to the users where to copy and paste the code. It is also where you would walk through how to build the `finish` directory, run the tests etc. for the user to be able to run your project on their own.
 
 3) _**Requesting for the approval**_ 
 
