@@ -44,10 +44,10 @@ Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to y
 
 2) _**Developing**_ 
 
-> **A. Creating your project [Finished]**
+> **A. Creating your project [finish]**
 > Develop code and write tests that are based on the project structure in the [guides-template](https://github.com/OpenLiberty/guides-template) in your own workspace. You will start by creating your project in the `finish` directory. This should be a very simple application that demonstrates the use of the topic you chose.
 
-> **B. Separating your starter code [Start]**
+> **B. Separating your starter code [start]**
 > Copy of the code from the `finish` directory to the `start` directory. You will now isolate the code that you want the user to focus on and remove them from the `start` directory. This would probably be whichever lines of code are essential to your topic.
 
 > **C. Writing your guide [README.adoc]**
