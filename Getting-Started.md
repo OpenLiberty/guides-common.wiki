@@ -20,7 +20,7 @@ See our OpenLiberty website: https://openliberty.io/guides/
 
 If the guide is introductory, make sure it explains the basic concepts of the technology. Test it out on someone who is new to the technology to make sure you haven't missed anything. Equally, don't include unnecessary information that doesn't help them to learn about the technology - that's just confusing and overwhelming.
 
-### Guide structure and template
+### Know the guide structure and template
 
 The aim is to get the user doing something as quickly as possible. We do this in two ways:
 
@@ -32,7 +32,7 @@ The aim is to get the user doing something as quickly as possible. We do this in
 
 Make sure to follow the [Template of the Guide](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc).
 
-### Get to know the writing styles
+### Know the writing styles
 Make sure you read the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles)
 
 
