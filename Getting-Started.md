@@ -53,9 +53,9 @@ Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to y
 > **C. Writing your guide [README.adoc]**
 > Write a guide that follows the `template.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template). This is step is when you specifically explain the parts of code that you removed from Step B and explain to the users where to copy and paste the code. It is also where you would walk through how to build the `finish` directory, run the tests etc. for the user to be able to run your project on their own.
 
-3) _**Requesting for the approval**_ 
+3) _**Contacting the OpenLiberty team**_ 
 
-Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) that describes the topic you write, add a link that points to the repository which contains your complete draft of your guide, contacting the OpenLiberty guide team. 
+Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) that describes the topic you write, add a link that points to the repository which contains your complete draft of your guide, contacting the OpenLiberty team. 
 
 4) _**Signing the license agreement**_ 
 
