@@ -40,7 +40,7 @@ Make sure you read the [Guidelines for Structure and Styles](https://github.com/
 
 1) _**Cloning**_ 
 
-Clone the `guides-template` to your own workspace.
+Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to your own workspace.
 
 2) _**Developing**_ 
 
