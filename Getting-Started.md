@@ -63,7 +63,7 @@ You will contribute the guide via a pull request, so you must signoff on the [In
 
 5) _**Creating a pull request**_ 
 
-Request to create a draft guide repo named `draft-guide-{name}` in the public GitHub. After we obtain the signed CLA, you are welcome to open a pull request that contains your commits for the guide, and the team will be notified for review. 
+Once your guide topic is approved by the OpenLiberty team, request to create a draft guide repo named `draft-guide-{name}` in the public GitHub. After we obtain the signed CLA, you are welcome to open a pull request that contains your commits for the guide, and the team will be notified for review. 
 
 # Stage 5: Review process
 
