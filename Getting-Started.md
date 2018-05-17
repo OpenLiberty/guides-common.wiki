@@ -44,11 +44,11 @@ Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to y
 
 2) _**Developing**_ 
 
-Develop code and write tests that are based on the project structure in the `guides-template` in your own workspace. Write a guide that follows the template.adoc in the `guides-template`.
+Develop code and write tests that are based on the project structure in the [guides-template](https://github.com/OpenLiberty/guides-template) in your own workspace. Write a guide that follows the `template.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template).
 
 3) _**Requesting for the approval**_ 
 
-Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) that describes the topic you write, add a link that points to the repository which contains your complete draft of your guide, request for a member in the OpenLiberty team to approve your proposal. 
+Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) that describes the topic you write, add a link that points to the repository which contains your complete draft of your guide, contacting the OpenLiberty guide team. 
 
 4) _**Signing the license agreement**_ 
 
