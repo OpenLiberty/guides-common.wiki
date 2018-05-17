@@ -51,7 +51,7 @@ Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to y
 > Copy of the code from the `finish` directory to the `start` directory. You will now isolate the code that you want the user to focus on and remove them from the `start` directory. This would probably be whichever lines of code are essential to your topic.
 
 > **C. Writing your guide [README.adoc]**
-> Write a guide that follows the `template.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template). This is step is when you specifically explain the parts of code that you removed from Step B and explain to the users where to copy and paste the code. It is also where you would walk through how to build the `finish` directory, run the tests etc. for the user to be able to run your project on their own.
+> Write a guide that follows the `template.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template). This step is when you specifically explain the parts of code that you removed from Step B and explain to the users where to copy and paste the code. It is also where you would walk through how to build the `finish` directory, run the tests etc. for the user to be able to run your project on their own.
 
 3) _**Opening an issue**_ 
 
@@ -79,7 +79,7 @@ Before proceeding further, you should check off items in this [checklist](https:
 
 For detailed descriptions about reviews: [link](https://github.com/OpenLiberty/guides-common/wiki/Review-Process)
 
-# Stage 6: Post-Publishing Maintainance
+# Stage 6: Post-Publishing Maintenance
 1) Fix any issues opened by the public as soon as possible.
 2) Update feature versions.
 3) Propagate updates from other guides accordingly.
