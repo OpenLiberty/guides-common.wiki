@@ -38,9 +38,13 @@ Make sure you read the [Guidelines for Structure and Styles](https://github.com/
 
 # Stage 4: Detailed steps to start creating a new guide:
 1) _**Proposing a topic(Optional)**_ 
-Propose a topic of the guide, create an issue in `guides-commons` that describes the topic, get some feedback from the OpenLiberty team.
+
+Propose a topic of the guide, create an issue in [guides-commons](https://github.com/OpenLiberty/guides-common/issues) that describes the topic, get some feedback from the OpenLiberty team.
+
 2) _**Cloning**_ 
+
 Clone the `guides-template` to your own workspace.
+
 3) _**Developing**_ 
 Develop code and write tests that are based on the project structure in the `guides-template` in your own workspace. Write a guide that follows the template.adoc in the `guides-template`.
 4) _**Requesting for the approval**_ 
