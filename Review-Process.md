@@ -1,6 +1,6 @@
 # Introduction
-1) **Peer Review(Optional)** - Review by a member in the team
-2) **Content Review(Optional)** - Review by the architect for the guide content
+1) **Peer Review** - Review by a member in the team
+2) **Content Review** - Review by the architect for the guide content
 3) **SME Review** - Review by SME for technical accuracy and feedback
 4) **User Review** - Review and walkthrough by a non-SME (e.g. new user, less experienced person) to ensure the guide works, and that the structure makes sense and is usable
 5) **Information Development Review** - Review and editing for language
