@@ -1,11 +1,8 @@
 # Outline to convert a static guide to the multipane design:
 
-## 1. Create a multipane branch
-Important: do not deliver this to the master branch while testing it because it will affect the guide on openliberty.io before it's polished. https://qa-guides.mybluemix.net/ will clone the branch 'multipane' for testing, and then when all of the guides are converted to the new design we can deliver the changes to master.
+## 1. Set the layout to 'guide-multipane'
 
-## 2. Change the layout from 'guide' to 'guide-multipane'
-
-## 3. Include entire source code files
+## 2. Include entire source code files
 Add the file includes in the asciidoc for files that you want to appear on the right column, with role="code_column" specified for each file. The files included with role="code_column" will be shown in full screen view while the files included already in the guide will be shown in the mobile/single column view where there is no code column. The code column on the right is exactly 90 characters per line and remains a constant width when resizing the width of the browser, so that the code can be written once and always work. The guide column grows and shrinks according to the width of the browser.
 
 The file name should be provided above the file include. The linenums attribute is important for the hotspots (described below) to work.
@@ -36,7 +33,7 @@ Create the JAX-RS application class in the src/main/java/io/openliberty/guides/r
 -----
 ```
 
-## 4. Hotspots
+## 3. Hotspots
 Code on the right can be highlighted when hovering over certain "hotspots" in the guide. These hotspots can be just text or also a code command, and can be specified using the role='hotspot'. To specify what lines to highlight when hovering over the hotspot, use the role="hotspot=<start line>-<end line>" in the attributes of the code block:
 
 Text hotspot example:
@@ -96,7 +93,7 @@ You have just added roles-based access control to the `InventoryResource` class.
 Similarly, for each specific service, the [hotspot=25 hotspot=49]`@RolesAllowed` annotation sets which roles are allowed to access it. Therefore, the inventory service is properly secured, as well.
 ```
 
-## 5. Styling included files
+## 4. Styling included files
 For the Getting started / Maven and other included asciidocs that need to be styled, add [role='command'] above it to style it as a command.
 
 ```
@@ -106,11 +103,13 @@ For the Getting started / Maven and other included asciidocs that need to be sty
 -----
 ```
 
-## 6. Guide Attribution
-Add include::https://raw.githubusercontent.com/OpenLiberty/guides-common/multipane/attribution.adoc[subs="attributes"]
+## 5. Guide Attribution
+Add include::{common-includes}/attribution.adoc[subs="attributes"]
 at the bottom of the guide somewhere to include the common guide attribution.
+Specify who the guide is attributed to at in the front-matter. By default use 'Open Liberty':
+:guide-author: Open Liberty
 
-## 7. Related Links section
+## 6. Related Links section
 At the end of the guide, there are various links to different related documentation in the design. These can be specified in a section named "Related Links" in the asciidoc.
 ----
 == Related Links
