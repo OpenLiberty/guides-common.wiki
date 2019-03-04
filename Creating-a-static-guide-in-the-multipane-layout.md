@@ -106,7 +106,7 @@ For the Getting started / Maven and other included asciidocs that need to be sty
 ## 5. Guide Attribution
 Add include::{common-includes}/attribution.adoc[subs="attributes"]
 at the bottom of the guide somewhere to include the common guide attribution.
-Specify who the guide is attributed to at in the front-matter. By default use 'Open Liberty':
+Specify who the guide is attributed to at in the front-matter. By default use 
 :guide-author: Open Liberty
 
 ## 6. Related Links section
