@@ -1,4 +1,4 @@
-# Outline to convert a static guide to the multipane design:
+# Outline to create a static guide in the multipane layout:
 
 ## 1. Set the layout to 'guide-multipane'
 
