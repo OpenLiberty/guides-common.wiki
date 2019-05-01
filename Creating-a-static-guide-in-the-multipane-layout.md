@@ -34,8 +34,9 @@ Create the JAX-RS application class in the src/main/java/io/openliberty/guides/r
 ```
 
 ## 3. Hotspots
-Code on the right can be highlighted when hovering over certain "hotspots" in the guide. These hotspots can be just text or also a code command, and can be specified using the role='hotspot'. To specify what lines to highlight when hovering over the hotspot, use the role="hotspot=<start line>-<end line>" in the attributes of the code block:
+Code on the right can be highlighted when hovering over certain "hotspots" in the guide. These hotspots can be just text or also a code command, and can be specified using the role='hotspot'. Hotspots can be specified to highlight either a range of lines or to highlight a tag in the file. 
 
+To specify what lines to highlight when hovering over the hotspot, use the `role="hotspot=<start line>-<end line>"` in the attributes of the code block:
 Text hotspot example:
 ```
 [role="hotspot=1-12"]
@@ -64,6 +65,40 @@ available without the need of instantiating it yourself.
 ```
 
 This will highlight the lines 1-12 on the right column when hovering over this block. In mobile view, instead of the code column on the right being shown, these lines will be shown instead (right after where the hotspot is).
+
+To highlight code surrounded by tags in the included code file, just put the name of the tag on the hotspot.
+For example:
+```
+----
+The [hotspot=dependencies file=1]`dependencies` section defines what is needed to compile and 
+test the code.
+----
+```
+
+This will highlight all of the lines between the open tag: `// tag::dependencies[]` and the closing tag: `// end::dependencies[]` in the file.
+
+To enable tag hotspots in the guide, you will need to make sure that the tags are not limited in the include statement in the `README.adoc` file. As you see below, the brackets after `build.gradle` in the include statement are empty which enables the UI to load the tags and allow them to be highlighted.
+
+```
+build.gradle
+[source, gradle, linenums, role='code_column']
+----
+include::finish/build.gradle[]
+----
+```
+
+If you wish to still omit a tag from showing up in the guide but want to use hotspots that highlight a tag, then you can add `hide_tags=<tag_name1,tag_name2>` to the role of the included source:
+
+```
+----
+server.xml
+[source, xml, linenums, role='code_column hide_tags=simple-config,preflight-config']
+----
+include::finish/src/main/liberty/config/server.xml[]
+----
+```
+
+This will load the `server.xml` file into the guide but hide the `simple-config` tag and the `preflight-config` tag. 
 
 You can also specify a hotspot to switch to a file but not highlight it, by just adding `hotspot` instead of `hotspot=<start line>-<end line>`. 
 
