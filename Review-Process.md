@@ -36,7 +36,7 @@ Review and edit of the text of the guide by a member of the ID team. May involve
 
 # Pre-publishing tests
 
-- Check appearance on the test site https://qa-guides.mybluemix.net/guides for the guide. Verify that all text (contents, headings, paragraphs, codes, outputs) are displayed properly.
+- Check appearance on the test site for the guide. Verify that all text (contents, headings, paragraphs, codes, outputs) are displayed properly.
 - Start from fresh, clone the repo and run "mvn install" on the finish directory.
 - Follow the steps to test the guide to make sure it's working (from /start to finish).
 
