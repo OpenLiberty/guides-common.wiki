@@ -1,8 +1,8 @@
 # Introduction
 1) **Content Review** - Review by the architect for the guide content
-2) **Peer Review** - Review by a member in the team
+2) **Peer Review** - Review by team members for all 3 platforms: Mac, Linux, and Windows
 3) **SME Review** - Review by SME for technical accuracy and feedback
-4) **User Review** - Review and walkthrough by a non-SME (e.g. new user, less experienced person) to ensure the guide works, and that the structure makes sense and is usable
+4) **User Review** - Review and walk-through by a non-SME (e.g. new user, less experienced person) to ensure the guide works, and that the structure makes sense and is usable
 5) **Information Development Review** - Review and editing for language
 6) **Pre-publishing Test Review** - Review the final version of the guide before publishing, make sure code and guide work perfectly fine
 7) **Post-publishing Test Review** - Review the published guide, make sure everything displays properly
